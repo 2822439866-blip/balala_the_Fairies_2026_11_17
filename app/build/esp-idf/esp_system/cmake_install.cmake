@@ -39,6 +39,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/esp-idf/esp_system/port/cmake_install.cmake")
+  include("T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/esp-idf/esp_system/port/cmake_install.cmake")
 endif()
 

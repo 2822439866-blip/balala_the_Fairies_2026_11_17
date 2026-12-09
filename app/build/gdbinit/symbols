@@ -18,8 +18,8 @@ end
 
 # Load bootloader symbols
 set confirm off
-    add-symbol-file T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader/bootloader.elf
+    add-symbol-file T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader/bootloader.elf
 set confirm on
 
 # Load application symbols
-file T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/app.elf
+file T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/app.elf

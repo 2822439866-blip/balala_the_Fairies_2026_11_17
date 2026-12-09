@@ -1,6 +1,6 @@
 /* Automatically generated file; DO NOT EDIT */
 /* Espressif IoT Development Framework Linker Script */
-/* Generated from: T:\My_project\TinyML\balala_the_Fairies_2026_11_17\app\build\esp-idf\esp_system\ld\sections.ld.in */
+/* Generated from: T:\Project\TinyML\balala_the_Fairies_2026_11_17\app\build\esp-idf\esp_system\ld\sections.ld.in */
 
 /*
  * SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD

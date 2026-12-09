@@ -10,18 +10,18 @@ if(NOT EXISTS "T:/DevEnv/espressif/idf/v5.4.4/esp-idf/components/bootloader/subp
   file(MAKE_DIRECTORY "T:/DevEnv/espressif/idf/v5.4.4/esp-idf/components/bootloader/subproject")
 endif()
 file(MAKE_DIRECTORY
-  "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader"
-  "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix"
-  "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/tmp"
-  "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp"
-  "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src"
-  "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp"
+  "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader"
+  "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix"
+  "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/tmp"
+  "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp"
+  "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src"
+  "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
+    file(MAKE_DIRECTORY "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
 endif()

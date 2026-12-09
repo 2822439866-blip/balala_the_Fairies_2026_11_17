@@ -1859,7 +1859,7 @@ rule C_STATIC_LIBRARY_LINKER____idf_main_
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = T:\DevEnv\espressif\tools\cmake\3.30.2\bin\cmake.exe --regenerate-during-build -ST:\My_project\TinyML\balala_the_Fairies_2026_11_17\app -BT:\My_project\TinyML\balala_the_Fairies_2026_11_17\app\build
+  command = T:\DevEnv\espressif\tools\cmake\3.30.2\bin\cmake.exe --regenerate-during-build -ST:\Project\TinyML\balala_the_Fairies_2026_11_17\app -BT:\Project\TinyML\balala_the_Fairies_2026_11_17\app\build
   description = Re-running CMake...
   generator = 1
 

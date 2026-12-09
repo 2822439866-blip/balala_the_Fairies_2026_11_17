@@ -1,4 +1,4 @@
-# Install script for directory: T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/managed_components/espressif__esp-tflite-micro
+# Install script for directory: T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/managed_components/espressif__esp-tflite-micro
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

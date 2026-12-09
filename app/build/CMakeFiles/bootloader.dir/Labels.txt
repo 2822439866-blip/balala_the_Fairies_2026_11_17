@@ -1,13 +1,13 @@
 # Target labels
  bootloader
 # Source files and their labels
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/CMakeFiles/bootloader
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/CMakeFiles/bootloader.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/CMakeFiles/bootloader-complete.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
-T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/CMakeFiles/bootloader
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/CMakeFiles/bootloader.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/CMakeFiles/bootloader-complete.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

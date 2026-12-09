@@ -4,14 +4,14 @@ from tensorflow import keras
 from sklearn.metrics import confusion_matrix, classification_report
 
 #train数据
-x_input_train_cnn = np.load("T:\\Project\\TinyML\\balala_the_Fairies_2026_11_17\\train\\get_imput_x_y\\train\\x_input_CNN.npy")
-y_input_train_cnn = np.load("T:\\Project\\TinyML\\balala_the_Fairies_2026_11_17\\train\\get_imput_x_y\\train\\y_input_CNN.npy")
+x_input_train_cnn = np.load("train/x_input_CNN.npy")
+y_input_train_cnn = np.load("train/y_input_CNN.npy")
 print(x_input_train_cnn.shape)
 print(y_input_train_cnn.shape)
 
 #verify数据
-x_input_verify_cnn = np.load("T:\\Project\\TinyML\\balala_the_Fairies_2026_11_17\\train\\get_imput_x_y\\verify\\x_input_CNN.npy")
-y_input_verify_cnn = np.load("T:\\Project\\TinyML\\balala_the_Fairies_2026_11_17\\train\\get_imput_x_y\\verify\\y_input_CNN.npy")
+x_input_verify_cnn = np.load("verify/x_input_CNN.npy")
+y_input_verify_cnn = np.load("verify/y_input_CNN.npy")
 print(x_input_verify_cnn.shape)
 print(y_input_verify_cnn.shape)
 
@@ -135,7 +135,7 @@ history = model.fit(
 
 
 #保存kears 模型
-tf.keras.models.save_model(model,filepath= 'kears.keras')
+tf.keras.models.save_model(model, filepath='kears.keras')
 
 
 

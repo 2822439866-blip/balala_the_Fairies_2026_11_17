@@ -3,4 +3,4 @@ source "T:/DevEnv/espressif/idf/v5.4.4/esp-idf/components/esp_app_format/Kconfig
 source "T:/DevEnv/espressif/idf/v5.4.4/esp-idf/components/esp_rom/Kconfig.projbuild"
 source "T:/DevEnv/espressif/idf/v5.4.4/esp-idf/components/esptool_py/Kconfig.projbuild"
 source "T:/DevEnv/espressif/idf/v5.4.4/esp-idf/components/partition_table/Kconfig.projbuild"
-source "T:/My_project/TinyML/balala_the_Fairies_2026_11_17/app/managed_components/espressif__esp-nn/Kconfig.projbuild"
+source "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/managed_components/espressif__esp-nn/Kconfig.projbuild"
