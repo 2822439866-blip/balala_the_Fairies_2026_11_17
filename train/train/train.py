@@ -214,7 +214,7 @@ def run_int8(tflite_bytes, X_float, y_true):
 
     print(confusion_matrix(y_true, y_hat, labels=[0,1, 2, 3, 4]))
     print(classification_report(y_true, y_hat, labels=[0,1, 2, 3, 4],
-                                target_names=["动作核心之外", "动作核心"], zero_division=0))
+                                target_names=["动作核心之外", "变身", "防御", "攻击", "找敌人"], zero_division=0))
     return y_hat
 
 y_int8_hat = run_int8(tflite_quant_model, x_input_verify_cnn, y_input_verify_cnn)
