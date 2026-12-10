@@ -2,7 +2,7 @@ import numpy as np
 import tensorflow as tf
 from tensorflow import keras
 from sklearn.metrics import confusion_matrix, classification_report
-
+#train代码已经训练出来 不再更新模型
 #train数据
 x_input_train_cnn = np.load("train/x_input_CNN.npy")
 y_input_train_cnn = np.load("train/y_input_CNN.npy")
