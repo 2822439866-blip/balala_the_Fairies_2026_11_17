@@ -136,7 +136,7 @@ predict_mistake_index = []
 for i in range(0,len(predict_tflite)):
     if predict_tflite[i] != predict_tflite_in8t[i]:  #检查float32和int8模型的区别
         predict_mistake_index.append(i)
-print('预测错误的滑动窗口数')
+print('预测错误的滑动窗口号')
 print(predict_mistake_index)
 
 quanted_change_maritx = []#每个float32和int8预测结果不同的时候 对印的滑动窗口的index
@@ -153,8 +153,7 @@ for i in range(0,5):
         statistics_quanted_change_maritx_float32_different_y[i][j] = 0
 
 
-#统计两个模型差距，以及float->int时 究竟有什么在变化
-
+#统计两个模型差距，以及float->int时 究竟有什么在变化 得出伤害
 damage = 0
 rescue = 0
 w2w = 0
@@ -177,6 +176,8 @@ print(statistics_quanted_change_maritx_int8_different_float32)
 print("-----------------------------------------")
 print('行是原始 列是float模型预测 与 原始不同 的次数')
 print(statistics_quanted_change_maritx_float32_different_y)
+
+
 
 #我们要看这些量化的掉点 是量化的固有成本 还是量化的scale zeropint配置问题（input被clip削顶）
 lo, hi = (0 - 143) * 0.005224, (255 - 143) * 0.005224
@@ -216,6 +217,8 @@ difference_predict_score = np.abs(predict_tflite_score - predict_tflite_in8_scor
 difference_predict_score_sorted = np.sort(difference_predict_score)
 long = len(difference_predict_score_sorted)
 
+
+
 plt.rcParams["font.family"] = ["SimHei", "Microsoft YaHei"]
 plt.rcParams["axes.unicode_minus"] = False
 plt.hist(difference_predict_score, bins=50)
@@ -232,14 +235,21 @@ print('中位数：',difference_predict_score[int( long / 2 )],
       '超过两倍scale的窗口数',(difference_predict_score > 0.00390625*2).sum()
       )
 
+
+#融合上反转窗（int float不同）  类型， 越界情况， margin， deltmax
+print("----------------------------------------")
+print("融合上反转窗（int float不同）  类型， 越界情况， margin， deltmax")
+print("idx 真值 float判 int8判 类型 margin 真截断 dmax")
+s, z = 0.005223946180194616,143
+for row in quanted_change_maritx:
+    i, y, fp, ip = [int(x) for x in row]
+    q_raw = np.round(x_input_verify_cnn[i]/s) + z
+    clipn = int((q_raw > 255).sum() + (q_raw < 0).sum())
+    t = "伤害" if fp==y else ("回补" if ip==y else "错→错")
+    print(i, y, fp, ip, t, round(score_distance[i],3), clipn, round(difference_predict_score[i],4))
+
+
 print('换了rap 量化数据集 更改了scale 看看效果')#模型来源：train/tflite_quant_model_v2.tflite
-
-
-
-
-
-
-
 tflite_in8v2_model_drr = 'T:\\Project\\TinyML\\balala_the_Fairies_2026_11_17\\train\\tflite_quant_model_v2.tflite'
 predict_tflite_in8v2_score, predict_tflite_in8tv2 = run_tflite(tflite_in8v2_model_drr,x_input_verify_cnn)
 cm_tflite_int8v2 = confusion_matrix(y_input_verify_cnn, predict_tflite_in8tv2, labels=[0, 1,2,3,4])
@@ -309,7 +319,7 @@ for i in damage_list_v2:
     print('窗口index:',i, names[int(y_input_verify_cnn[i])], round(score_distance[i], 3), window_inedx_over_line_count_v2[i])
 
 
-print("我们看看v2后 float模型 和int_v2模型输出标签的置信度差距")
+
 difference_predict_score_v2 = np.abs(predict_tflite_score - predict_tflite_in8v2_score).max(axis = 1)
 difference_predict_score_sorted_v2 = np.sort(difference_predict_score_v2)
 long_v2 = len(difference_predict_score_sorted_v2)
@@ -329,3 +339,4 @@ print('中位数：',difference_predict_score_v2[int( long / 2 )],
       '超过两倍scale的窗口数',(difference_predict_score_v2 > 0.00390625*2).sum()
       )
 
+print("idx 真值 float判 int8判 类型 margin 真截断 dmax")
