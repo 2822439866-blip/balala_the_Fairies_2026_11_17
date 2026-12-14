@@ -19246,206 +19246,206 @@ LOAD T:/DevEnv/espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf
                 0x3f40c360       0x1c esp-idf/main/libmain.a(app.cpp.obj)
                 0x3f40c360                vtable for tflite::micro::MicroMutableOpResolver<7u>
  .rodata._ZL7g_model
-                0x3f40c37c     0x2638 esp-idf/main/libmain.a(app.cpp.obj)
+                0x3f40c37c     0x2630 esp-idf/main/libmain.a(app.cpp.obj)
  .rodata._ZN6tflite5micro17ConvertTensorTypeENS_10TensorTypeEPNS0_10TfLiteTypeE.str1.4
-                0x3f40e9b4       0x24 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
+                0x3f40e9ac       0x24 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
  .rodata._ZN6tflite5micro8ParseAddEPKNS_8OperatorEPNS0_20BuiltinDataAllocatorEPPv.str1.4
-                0x3f40e9b4       0x2c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
+                0x3f40e9ac       0x2c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
  .rodata._ZN6tflite5micro19ParseFullyConnectedEPKNS_8OperatorEPNS0_20BuiltinDataAllocatorEPPv.str1.4
-                0x3f40e9b4       0x2a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
+                0x3f40e9ac       0x2a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
  .rodata._ZN6tflite5micro12ParseReshapeEPKNS_8OperatorEPNS0_20BuiltinDataAllocatorEPPv.str1.4
-                0x3f40e9b4      0x163 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
+                0x3f40e9ac      0x163 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_conversions.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator17AllocateVariablesEPKNS_8SubGraphEPNS0_16TfLiteEvalTensorEPKl.str1.4
-                0x3f40e9b4       0x2e esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x2e esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator28AllocateNodeAndRegistrationsEPKNS_5ModelEPNS0_19SubgraphAllocationsE.str1.4
-                0x3f40e9b4       0x36 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x36 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator24AllocateTempTfLiteTensorEPKNS_5ModelEPKNS0_19SubgraphAllocationsEii.str1.4
-                0x3f40e9b4      0x1c4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac      0x1c4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator30AllocatePersistentTfLiteTensorEPKNS_5ModelEPKNS0_19SubgraphAllocationsEii.str1.4
-                0x3f40e9b4       0x82 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x82 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro8internal25GetFlatbufferTensorBufferERKNS_6TensorEPKN11flatbuffers6VectorINS5_6OffsetINS_6BufferEEEmEE.str1.4
-                0x3f40e9b4       0xca esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0xca esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator25AllocateTfLiteEvalTensorsEPKNS_5ModelEPNS0_19SubgraphAllocationsE.str1.4
-                0x3f40e9b4      0x133 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac      0x133 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro8internal36InitializeTfLiteTensorFromFlatbufferEPNS0_26IPersistentBufferAllocatorEPNS0_29INonPersistentBufferAllocatorEbRKNS_6TensorEPKN11flatbuffers6VectorINS9_6OffsetINS_6BufferEEEmEEPNS0_12TfLiteTensorE.str1.4
-                0x3f40e9b4      0x10c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac      0x10c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator20StartModelAllocationEPKNS_5ModelE.str1.4
-                0x3f40e9b4       0x86 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x86 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator21FinishModelAllocationEPKNS_5ModelEPNS0_19SubgraphAllocationsEPPNS0_19ScratchBufferHandleE.str1.4
-                0x3f40e9b4       0x4b esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x4b esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro14MicroAllocator27RequestScratchBufferInArenaEjiPi.str1.4
-                0x3f40e9b4       0x37 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x37 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZTVN6tflite5micro12_GLOBAL__N_125MicroBuiltinDataAllocatorE
-                0x3f40e9b4       0x18 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9ac       0x18 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZTVN6tflite5micro14MicroAllocatorE
-                0x3f40e9cc       0x4c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
-                0x3f40e9cc                vtable for tflite::micro::MicroAllocator
+                0x3f40e9c4       0x4c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40e9c4                vtable for tflite::micro::MicroAllocator
  .rodata._ZN6tflite5micro12_GLOBAL__N_1L19kZeroLengthIntArrayE
-                0x3f40ea18        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
+                0x3f40ea10        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocator.cc.obj)
  .rodata._ZN6tflite5micro17TfLiteTypeGetNameENS0_10TfLiteTypeE.str1.4
-                0x3f40ea1c       0xe9 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_common.cc.obj)
+                0x3f40ea14       0xe9 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_common.cc.obj)
  .rodata._ZN6tflite5micro16MicroInterpreter5inputEj.str1.4
-                0x3f40ea1c      0x16f esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14      0x16f esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
  .rodata._ZN6tflite5micro16MicroInterpreter6outputEj.str1.4
-                0x3f40ea1c       0x2c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14       0x2c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
  .rodata._ZN6tflite5micro16MicroInterpreter44PrepareNodeAndRegistrationDataFromFlatbufferEv.str1.4
-                0x3f40ea1c      0x1b9 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14      0x1b9 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
  .rodata._ZN6tflite5micro16MicroInterpreter15AllocateTensorsEv.str1.4
-                0x3f40ea1c      0x10a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14      0x10a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
  .rodata._ZN6tflite5micro16MicroInterpreter6InvokeEv.str1.4
-                0x3f40ea1c       0x2d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14       0x2d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
  .rodata.str1.4
-                0x3f40ea1c      0xb73 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14      0xb73 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
  .rodata._ZZN6tflite24EnumNamesBuiltinOperatorEvE5names
-                0x3f40ea1c      0x34c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
-                0x3f40ea1c                tflite::EnumNamesBuiltinOperator()::names
+                0x3f40ea14      0x34c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter.cc.obj)
+                0x3f40ea14                tflite::EnumNamesBuiltinOperator()::names
  .rodata._ZN12_GLOBAL__N_19VDebugLogEPKcz$constprop$0.str1.4
-                0x3f40ed68        0x3 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_log.cc.obj)
+                0x3f40ed60        0x3 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_log.cc.obj)
  .rodata._ZN6tflite5micro25GetRegistrationFromOpCodeEPKNS_12OperatorCodeERKNS0_15MicroOpResolverEPPKNS0_16TFLMRegistrationE.str1.4
-                0x3f40ed68       0x87 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_op_resolver.cc.obj)
+                0x3f40ed60       0x87 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_op_resolver.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_114ExpandDimsEvalEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68       0x45 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(expand_dims.cc.obj)
+                0x3f40ed60       0x45 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(expand_dims.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_117ExpandDimsPrepareEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68      0x2c8 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(expand_dims.cc.obj)
+                0x3f40ed60      0x2c8 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(expand_dims.cc.obj)
  .rodata._ZN6tflite5micro32CreateWritableTensorDimsWithCopyEPNS0_13TfLiteContextEPNS0_12TfLiteTensorEPNS0_16TfLiteEvalTensorE.str1.4
-                0x3f40ed68       0xa3 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
+                0x3f40ed60       0xa3 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
  .rodata._ZN6tflite5micro32GetQuantizedConvolutionMultiplerEPNS0_13TfLiteContextEPKNS0_12TfLiteTensorES5_S5_PS3_Pd.str1.4
-                0x3f40ed68       0x3d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
+                0x3f40ed60       0x3d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
  .rodata._ZN6tflite5micro33CalculateActivationRangeQuantizedEPNS0_13TfLiteContextENS0_21TfLiteFusedActivationEPNS0_12TfLiteTensorEPlS6_.str1.4
-                0x3f40ed68       0x2e esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
+                0x3f40ed60       0x2e esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
  .rodata._ZN6tflite5micro37PopulateConvolutionQuantizationParamsEPNS0_13TfLiteContextEPKNS0_12TfLiteTensorES5_S5_PS3_RKNS0_21TfLiteFusedActivationEPlPiSA_SA_SA_SA_i.str1.4
-                0x3f40ed68      0x189 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
+                0x3f40ed60      0x189 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(kernel_util.cc.obj)
  .rodata._ZN6tflite5micro23PrepareReshapeReferenceEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68      0x193 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reshape_common.cc.obj)
+                0x3f40ed60      0x193 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reshape_common.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_1L7PrepareEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68      0x2b9 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv.cc.obj)
+                0x3f40ed60      0x2b9 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_1L4EvalEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68       0x64 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv.cc.obj)
+                0x3f40ed60       0x64 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_121FullyConnectedPrepareEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68      0x12c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected.cc.obj)
+                0x3f40ed60      0x12c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_118FullyConnectedEvalEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68       0x46 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected.cc.obj)
+                0x3f40ed60       0x46 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_1L7PrepareEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68      0x11f esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(softmax.cc.obj)
+                0x3f40ed60      0x11f esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(softmax.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_1L4EvalEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40ed68       0x1c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(softmax.cc.obj)
+                0x3f40ed60       0x1c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(softmax.cc.obj)
  .rodata._ZN6tflite5micro19GreedyMemoryPlanner9AddBufferEiii.str1.4
-                0x3f40ed68       0x1d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
+                0x3f40ed60       0x1d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
  .rodata._ZN6tflite5micro19GreedyMemoryPlanner15PrintMemoryPlanEv.str1.4
-                0x3f40ed68       0x4a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
+                0x3f40ed60       0x4a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
  .rodata._ZN6tflite5micro19GreedyMemoryPlanner18GetOffsetForBufferEiPi.str1.4
-                0x3f40ed68       0x29 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
+                0x3f40ed60       0x29 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
  .rodata._ZTVN6tflite5micro19GreedyMemoryPlannerE
-                0x3f40ed68       0x30 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
-                0x3f40ed68                vtable for tflite::micro::GreedyMemoryPlanner
+                0x3f40ed60       0x30 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(greedy_memory_planner.cc.obj)
+                0x3f40ed60                vtable for tflite::micro::GreedyMemoryPlanner
  .rodata._ZN6tflite5micro19LinearMemoryPlanner9AddBufferEiii.str1.4
-                0x3f40ed98       0x1d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(linear_memory_planner.cc.obj)
+                0x3f40ed90       0x1d esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(linear_memory_planner.cc.obj)
  .rodata._ZN6tflite5micro19LinearMemoryPlanner18GetOffsetForBufferEiPi.str1.4
-                0x3f40ed98       0x29 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(linear_memory_planner.cc.obj)
+                0x3f40ed90       0x29 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(linear_memory_planner.cc.obj)
  .rodata._ZTVN6tflite5micro19LinearMemoryPlannerE
-                0x3f40ed98       0x30 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(linear_memory_planner.cc.obj)
-                0x3f40ed98                vtable for tflite::micro::LinearMemoryPlanner
+                0x3f40ed90       0x30 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(linear_memory_planner.cc.obj)
+                0x3f40ed90                vtable for tflite::micro::LinearMemoryPlanner
  .rodata._ZN6tflite5micro26SingleArenaBufferAllocator12ResizeBufferEPhjj.str1.4
-                0x3f40edc8       0xb2 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
+                0x3f40edc0       0xb2 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
  .rodata._ZN6tflite5micro26SingleArenaBufferAllocator12AllocateTempEjj.str1.4
-                0x3f40edc8       0x49 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
+                0x3f40edc0       0x49 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
  .rodata._ZN6tflite5micro26SingleArenaBufferAllocator20IsAllTempDeallocatedEv.str1.4
-                0x3f40edc8       0x42 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
+                0x3f40edc0       0x42 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
  .rodata._ZN6tflite5micro26SingleArenaBufferAllocator24AllocatePersistentBufferEjj.str1.4
-                0x3f40edc8       0x49 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
+                0x3f40edc0       0x49 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
  .rodata._ZN6tflite5micro26SingleArenaBufferAllocator20ResetTempAllocationsEv.str1.4
-                0x3f40edc8       0x45 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
+                0x3f40edc0       0x45 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
  .rodata._ZTVN6tflite5micro26SingleArenaBufferAllocatorE
-                0x3f40edc8       0x5c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
-                0x3f40edc8                vtable for tflite::micro::SingleArenaBufferAllocator
+                0x3f40edc0       0x5c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(single_arena_buffer_allocator.cc.obj)
+                0x3f40edc0                vtable for tflite::micro::SingleArenaBufferAllocator
  .rodata._ZN6tflite5micro29MultiplyByQuantizedMultiplierElli.str1.4
-                0x3f40ee24       0xd6 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(common.cc.obj)
+                0x3f40ee1c       0xd6 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(common.cc.obj)
  .rodata._ZN6tflite5micro29MultiplyByQuantizedMultiplierExli.str1.4
-                0x3f40ee24      0x135 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(common.cc.obj)
+                0x3f40ee1c      0x135 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(common.cc.obj)
  .rodata._ZN6tflite20NumSubgraphOperatorsEPKNS_5ModelEi.str1.4
-                0x3f40ee24      0x143 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_utils.cc.obj)
+                0x3f40ee1c      0x143 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(flatbuffer_utils.cc.obj)
  .rodata._ZN6tflite5micro21AllocationInfoBuilder20CreateAllocationInfoEi.str1.4
-                0x3f40ee24       0x41 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c       0x41 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro21AllocationInfoBuilder16ValidateSubgraphEPKNS_8SubGraphEPNS0_16TfLiteEvalTensorE.str1.4
-                0x3f40ee24      0x180 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c      0x180 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro21AllocationInfoBuilder24InitializeAllocationInfoEPKlPNS0_19SubgraphAllocationsE.str1.4
-                0x3f40ee24       0xca esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c       0xca esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro21AllocationInfoBuilder23MarkAllocationLifetimesEiPNS0_8internal20ScratchBufferRequestEPNS0_19ScratchBufferHandleEPNS0_19SubgraphAllocationsE.str1.4
-                0x3f40ee24       0xce esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c       0xce esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro21AllocationInfoBuilder32MarkSubgraphLifetimesIfNecessaryEPKNS_8OperatorEPNS0_8internal20ScratchBufferRequestEPNS0_19ScratchBufferHandleEPNS0_19SubgraphAllocationsE.str1.4
-                0x3f40ee24       0xd6 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c       0xd6 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro21AllocationInfoBuilder24GetOfflinePlannedOffsetsEPPKl.str1.4
-                0x3f40ee24      0x117 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c      0x117 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_1L24kOfflineMemAllocMetadataE
-                0x3f40ee24       0x18 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
+                0x3f40ee1c       0x18 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_allocation_info.cc.obj)
  .rodata._ZN6tflite5micro23MicroInterpreterContext20set_external_contextEPv.str1.4
-                0x3f40ee3c       0x3f esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_context.cc.obj)
+                0x3f40ee34       0x3f esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_context.cc.obj)
  .rodata._ZTVN6tflite5micro23MicroInterpreterContextE
-                0x3f40ee3c       0x54 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_context.cc.obj)
-                0x3f40ee3c                vtable for tflite::micro::MicroInterpreterContext
+                0x3f40ee34       0x54 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_context.cc.obj)
+                0x3f40ee34                vtable for tflite::micro::MicroInterpreterContext
  .rodata._ZN6tflite5micro21MicroInterpreterGraph14InvokeSubgraphEi.str1.4
-                0x3f40ee90       0x6c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
+                0x3f40ee88       0x6c esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
  .rodata._ZN6tflite5micro21MicroInterpreterGraph16PrepareSubgraphsEv.str1.4
-                0x3f40ee90       0x8b esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
+                0x3f40ee88       0x8b esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
  .rodata._ZN6tflite5micro21MicroInterpreterGraph17NumSubgraphInputsEi.str1.4
-                0x3f40ee90      0x143 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
+                0x3f40ee88      0x143 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
  .rodata._ZN6tflite5micro21MicroInterpreterGraph17GetSubgraphOutputEii.str1.4
-                0x3f40ee90       0xa2 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
+                0x3f40ee88       0xa2 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
  .rodata._ZN6tflite5micro21MicroInterpreterGraph19ResetVariableTensorEii.str1.4
-                0x3f40ee90       0x7b esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
+                0x3f40ee88       0x7b esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
  .rodata._ZTVN6tflite5micro21MicroInterpreterGraphE
-                0x3f40ee90       0x44 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
-                0x3f40ee90                vtable for tflite::micro::MicroInterpreterGraph
+                0x3f40ee88       0x44 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(micro_interpreter_graph.cc.obj)
+                0x3f40ee88                vtable for tflite::micro::MicroInterpreterGraph
  .rodata._ZN6tflite5micro19CalculateOpDataConvEPNS0_13TfLiteContextEPNS0_10TfLiteNodeERKNS0_16TfLiteConvParamsEiiiiiiNS0_10TfLiteTypeEPNS0_10OpDataConvE.str1.4
-                0x3f40eed4      0x10a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
+                0x3f40eecc      0x10a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
  .rodata._ZN6tflite5micro23kConvQuantizedDimensionE
-                0x3f40eed4        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
-                0x3f40eed4                tflite::micro::kConvQuantizedDimension
+                0x3f40eecc        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
+                0x3f40eecc                tflite::micro::kConvQuantizedDimension
  .rodata._ZN6tflite5micro17kConvOutputTensorE
-                0x3f40eed8        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
-                0x3f40eed8                tflite::micro::kConvOutputTensor
+                0x3f40eed0        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
+                0x3f40eed0                tflite::micro::kConvOutputTensor
  .rodata._ZN6tflite5micro15kConvBiasTensorE
-                0x3f40eedc        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
-                0x3f40eedc                tflite::micro::kConvBiasTensor
+                0x3f40eed4        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
+                0x3f40eed4                tflite::micro::kConvBiasTensor
  .rodata._ZN6tflite5micro18kConvWeightsTensorE
-                0x3f40eee0        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
-                0x3f40eee0                tflite::micro::kConvWeightsTensor
+                0x3f40eed8        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
+                0x3f40eed8                tflite::micro::kConvWeightsTensor
  .rodata._ZN6tflite5micro16kConvInputTensorE
-                0x3f40eee4        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
-                0x3f40eee4                tflite::micro::kConvInputTensor
+                0x3f40eedc        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(conv_common.cc.obj)
+                0x3f40eedc                tflite::micro::kConvInputTensor
  .rodata._ZN6tflite5micro29CalculateOpDataFullyConnectedEPNS0_13TfLiteContextENS0_21TfLiteFusedActivationENS0_10TfLiteTypeEPKNS0_12TfLiteTensorES7_S7_PS5_PNS0_20OpDataFullyConnectedE.str1.4
-                0x3f40eee8      0x196 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
+                0x3f40eee0      0x196 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
  .rodata._ZN6tflite5micro27kFullyConnectedOutputTensorE
-                0x3f40eee8        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
-                0x3f40eee8                tflite::micro::kFullyConnectedOutputTensor
+                0x3f40eee0        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
+                0x3f40eee0                tflite::micro::kFullyConnectedOutputTensor
  .rodata._ZN6tflite5micro25kFullyConnectedBiasTensorE
-                0x3f40eeec        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
-                0x3f40eeec                tflite::micro::kFullyConnectedBiasTensor
+                0x3f40eee4        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
+                0x3f40eee4                tflite::micro::kFullyConnectedBiasTensor
  .rodata._ZN6tflite5micro28kFullyConnectedWeightsTensorE
-                0x3f40eef0        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
-                0x3f40eef0                tflite::micro::kFullyConnectedWeightsTensor
+                0x3f40eee8        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
+                0x3f40eee8                tflite::micro::kFullyConnectedWeightsTensor
  .rodata._ZN6tflite5micro26kFullyConnectedInputTensorE
-                0x3f40eef4        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
-                0x3f40eef4                tflite::micro::kFullyConnectedInputTensor
+                0x3f40eeec        0x4 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(fully_connected_common.cc.obj)
+                0x3f40eeec                tflite::micro::kFullyConnectedInputTensor
  .rodata._ZN6tflite5micro24PrepareQuantizeReferenceEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40eef8      0x290 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(quantize_common.cc.obj)
+                0x3f40eef0      0x290 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(quantize_common.cc.obj)
  .rodata._ZN6tflite5micro21EvalQuantizeReferenceEPNS0_13TfLiteContextEPNS0_10TfLiteNodeE.str1.4
-                0x3f40eef8       0x23 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(quantize_common.cc.obj)
+                0x3f40eef0       0x23 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(quantize_common.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_113PrepareSimpleEPNS0_13TfLiteContextEPNS0_10TfLiteNodeEPlPi.str1.4
-                0x3f40eef8      0x10a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reduce_common.cc.obj)
+                0x3f40eef0      0x10a esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reduce_common.cc.obj)
  .rodata._ZN6tflite5micro12_GLOBAL__N_118QuantizedMeanOrSumIaEENS0_12TfLiteStatusEPNS0_13TfLiteContextEPNS0_10TfLiteNodeEPiS8_PlPNS0_12OpDataReduceEb$isra$0.str1.4
-                0x3f40eef8        0x7 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reduce_common.cc.obj)
+                0x3f40eef0        0x7 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reduce_common.cc.obj)
  .rodata._ZN6tflite5micro14EvalMeanHelperEPNS0_13TfLiteContextEPNS0_10TfLiteNodeEPNS0_12OpDataReduceE.str1.4
-                0x3f40eef8      0x1ec esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reduce_common.cc.obj)
+                0x3f40eef0      0x1ec esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(reduce_common.cc.obj)
  .rodata._ZN6tflite5micro22CalculateSoftmaxParamsEPNS0_13TfLiteContextEPKNS0_12TfLiteTensorEPS3_PKNS0_19TfLiteSoftmaxParamsEPNS0_13SoftmaxParamsE.str1.4
-                0x3f40eef8      0x223 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(softmax_common.cc.obj)
+                0x3f40eef0      0x223 esp-idf/espressif__esp-tflite-micro/libespressif__esp-tflite-micro.a(softmax_common.cc.obj)
  .rodata.esp_nn_softmax_s8_opt.str1.4
-                0x3f40eef8       0x22 esp-idf/espressif__esp-nn/libespressif__esp-nn.a(esp_nn_softmax_opt.c.obj)
+                0x3f40eef0       0x22 esp-idf/espressif__esp-nn/libespressif__esp-nn.a(esp_nn_softmax_opt.c.obj)
  .rodata.__FUNCTION__$0
-                0x3f40eef8       0x16 esp-idf/espressif__esp-nn/libespressif__esp-nn.a(esp_nn_softmax_opt.c.obj)
+                0x3f40eef0       0x16 esp-idf/espressif__esp-nn/libespressif__esp-nn.a(esp_nn_softmax_opt.c.obj)
  .rodata.str1.4
-                0x3f40ef0e       0x23 esp-idf/xtensa/libxtensa.a(xtensa_intr.c.obj)
- *fill*         0x3f40ef0e        0x2 
+                0x3f40ef06       0x23 esp-idf/xtensa/libxtensa.a(xtensa_intr.c.obj)
+ *fill*         0x3f40ef06        0xa 
  .rodata        0x3f40ef10       0x24 esp-idf/xtensa/libxtensa.a(xtensa_vectors.S.obj)
                 0x3f40ef10                _xt_coproc_sa_offset
  .rodata.gpio_input_disable.str1.4
