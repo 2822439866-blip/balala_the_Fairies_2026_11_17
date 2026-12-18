@@ -15,13 +15,16 @@ for i in range(0,data_row):
     if data_np[i][6] != 0:#########################
         curr_1 = True
     else: curr_1 = False
+
     if last_1 == False and curr_1 == True:#开始1
         start_1_index = i
     if last_1 == True and curr_1 == False:
         hand_move.append([start_1_index,i-1])
     last_1 = curr_1
-print("hand_move: ",hand_move)
+print("hand_move{不包含0的动作 下标（起始-结束）}: ",hand_move)
 print("hand_move 长度： ",len(hand_move))
+
+
 
 #整理完整的滑动窗口 在滑动窗口内 有完整的动作核心
 complete_move_windows = []
@@ -41,12 +44,12 @@ for i in range(0,len(data_np)-99,12):
     if start <= start_1_index and end_1_index < end:
         complete_move_windows.append([start,end])
 
-    #被包含时 选择下一个串口逻辑
+    #被包含时 选择下一个串口逻辑·
     if start > start_1_index:
         hand_move_index += 1
         if hand_move_index < len(hand_move):
             last_1_end_index = end_1_index
-            start_1_index, end_1_index = hand_move[hand_move_index][0], hand_move[hand_move_index][0]
+            start_1_index, end_1_index = hand_move[hand_move_index][0], hand_move[hand_move_index][1]
         else:break
 print(complete_move_windows)
 
