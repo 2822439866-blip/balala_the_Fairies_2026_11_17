@@ -82,8 +82,8 @@ print(cm_keras)
 cm_keras_message = matrix_read(cm_keras)
 print('准确率',cm_keras_message[0],'精确率',cm_keras_message[1],'召回率',cm_keras_message[2])
 
-y_true_bin = label_binarize(y_input_verify_cnn, classes=[0,1,2,3,4])
 '''
+y_true_bin = label_binarize(y_input_verify_cnn, classes=[0,1,2,3,4])
 for i in range(0,5):
     RocCurveDisplay.from_predictions(
         y_true_bin[:, i],
