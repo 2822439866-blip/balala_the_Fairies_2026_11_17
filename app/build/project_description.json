@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "app",
-    "project_version":    "v1.0-11-g10ec4a8-dirty",
+    "project_version":    "v1.0-12-ge7f4e95-dirty",
     "project_path":       "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app",
     "idf_path":           "T:/DevEnv/espressif/idf/v5.4.4/esp-idf",
     "build_dir":          "T:/Project/TinyML/balala_the_Fairies_2026_11_17/app/build",

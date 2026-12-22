@@ -193,13 +193,13 @@ void get_ptected_Invoke_task(void *arg){
                 input->data.uint8[i*6+j] = (uint8_t)q;
             }
         }
-
+        
         uint16_t start_time = esp_timer_get_time();
         if(interpreter.Invoke() != kTfLiteOk){//推理
             MicroPrintf("win Invoke failed"); continue;
         }
-
-        MicroPrintf("Invoke time: %d us", abs(esp_timer_get_time() - start_time));
+        uint16_t end_time = esp_timer_get_time();
+        MicroPrintf("Invoke time: %d us", end_time - start_time);
         auto out_it = std::max_element(output->data.uint8, output->data.uint8 + 5);//整理output数据
         out_put = (int)(std::distance(output->data.uint8,out_it));
         staff_history_message[curr_staff_history_message_index] = out_put;
