@@ -178,6 +178,10 @@ void get_ptected_Invoke_task(void *arg){
     TickType_t last = xTaskGetTickCount();
     const TickType_t period = pdMS_TO_TICKS(240);
 
+    //测试arena
+    MicroPrintf("arena used = %d / %d", (int)interpreter.arena_used_bytes(), kTensorArenaSize);
+
+
     while(true){
         build_win_from_windows();//准备数据
 
@@ -190,10 +194,12 @@ void get_ptected_Invoke_task(void *arg){
             }
         }
 
+        uint16_t start_time = esp_timer_get_time();
         if(interpreter.Invoke() != kTfLiteOk){//推理
             MicroPrintf("win Invoke failed"); continue;
         }
 
+        MicroPrintf("Invoke time: %d us", abs(esp_timer_get_time() - start_time));
         auto out_it = std::max_element(output->data.uint8, output->data.uint8 + 5);//整理output数据
         out_put = (int)(std::distance(output->data.uint8,out_it));
         staff_history_message[curr_staff_history_message_index] = out_put;
